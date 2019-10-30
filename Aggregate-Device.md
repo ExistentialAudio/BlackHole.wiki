@@ -1,1 +1,5 @@
-Aggregate Device
+# Aggregate Device
+
+## Setup
+
+## Troubleshooting
