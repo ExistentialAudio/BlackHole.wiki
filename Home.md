@@ -1,5 +1,9 @@
 ## Wiki Contents
 
+### Setup
+- [Installation](Installation)
+- [Uninstallation](Uninstallation)
+
 ### Audio MIDI Setup
 
 - [Multi-Output-Device](Multi-Output-Device)
