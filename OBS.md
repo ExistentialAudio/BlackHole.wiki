@@ -1,1 +1,1 @@
-Welcome to the BlackHole wiki!
+Under construction
