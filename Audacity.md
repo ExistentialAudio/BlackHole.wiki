@@ -1,3 +1,1 @@
-Under construction
-
-**IMPORTANT: Audacity is not compatible with Catalina**
+**WARNING: [Audacity is not compatible with Catalina](https://www.audacityteam.org/macos-10-15-catalina-is-not-yet-supported-by-audacity/)**
