@@ -12,8 +12,10 @@ If the `Audio Devices` window does not immediately appear when opening `Audio MI
 In the lower left hand corner of the `Audio Devices` click the `+` icon. Select `Create Multi-Output Device`
 
 ### 4. Select Output Devices
-In the new Multi-Output Device you just created select the audio devices that you want to output audio.
+In the new Multi-Output Device you just created select the audio devices that you want to output audio. It is highly recommended you enable `Drift Correction` for all devices except the Clock Source device.
 
 **IMPORTANT: Due to issues with macOS the Build-in Output must be enabled and listed as the top device in the Multi-Output**
+
+
 
 ## Troubleshooting
