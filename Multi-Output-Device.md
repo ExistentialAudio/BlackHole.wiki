@@ -11,12 +11,11 @@ If the `Audio Devices` window does not immediately appear when opening `Audio MI
 
 ![Spotlight Search for Audio Midi Setup](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/Multi-Output/2.png)
 
-### 3. Create Multi-Output Device
-In the lower left hand corner of the `Audio Devices` click the `+` icon. Select `Create Multi-Output Device`
-
-
 ![Spotlight Search for Audio Midi Setup](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/Multi-Output/3.png)
 
+
+### 3. Create Multi-Output Device
+In the lower left hand corner of the `Audio Devices` click the `+` icon. Select `Create Multi-Output Device`
 ### 4. Select Output Devices
 In the new Multi-Output device you just created select the audio devices that you want to output audio. It is highly recommended you enable `Drift Correction` for all devices except the Clock Source device.
 
