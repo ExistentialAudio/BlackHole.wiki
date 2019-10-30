@@ -4,4 +4,4 @@
 
 ### DAW Setup
 
-### HOW TO
+### Customization
