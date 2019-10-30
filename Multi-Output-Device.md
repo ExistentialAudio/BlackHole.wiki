@@ -13,6 +13,7 @@ In the lower left hand corner of the `Audio Devices` click the `+` icon. Select 
 
 ### 4. Select Output Devices
 In the new Multi-Output Device you just created select the audio devices that you want to output audio.
+
 **IMPORTANT: Due to issues with macOS the Build-in Output must be enabled and listed as the top device in the Multi-Output**
 
 ## Troubleshooting
