@@ -2,16 +2,16 @@
 
 
 ## Setup
-1. Open `Audio Midi Setup`
+### 1. Open `Audio Midi Setup`
 Use Spotlight `command`+`space` and type `Audio Midi Setup`. Click on the Audio Midi Setup app to open.
 
-2. Open `Audio Devices` Window
+### 2. Open `Audio Devices` Window
 If the `Audio Devices` window does not immediately appear when opening `Audio MIDI Setup` select `Audio Devices` from the `Windows` drop down menu in `Audio MIDI Setup`.
 
-3. Create Multi-Output Device
+### 3. Create Multi-Output Device
 In the lower left hand corner of the `Audio Devices` click the `+` icon. Select `Create Multi-Output Device`
 
-4. Select Output Devices
+### 4. Select Output Devices
 In the new Multi-Output Device you just created select the audio devices that you want to output audio.
 **nIMPORTANT: Due to issues with macOS the Build-in Output must be enabled and listed as the top device in the Multi-Output **
 
