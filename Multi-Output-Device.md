@@ -1,1 +1,3 @@
-Multi-Output Device
+# Multi-Output Device
+## Setup
+## Troubleshooting
