@@ -7,14 +7,14 @@
 
 ### Application Specific Setup
 
-- [Audacity]()
-- [Cubase]()
-- [Logic Pro X]()
-- [OBS]()
-- [Pro Tools]()
+- [Audacity](Audacity)
+- [Cubase](Cubase)
+- [Logic Pro X](Logic-Pro-X)
+- [OBS](OBS)
+- [Pro Tools](Pro-Tools)
 
 ### Advanced Customization
 
-- [Build with Xcode]()
-- [Change the Number of Channels]()
-- [Adjust Driver Latency]()
+- [Build with Xcode](Build-with-Xcode)
+- [Change the Number of Channels](Change-the-Number-of-Channels)
+- [Adjust Driver Latency](Adjust-Driver-Latency)
