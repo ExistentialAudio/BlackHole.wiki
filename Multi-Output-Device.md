@@ -3,7 +3,7 @@
 ### 1. Open Audio Midi Setup
 Use Spotlight `command`+`space` and type `Audio Midi Setup`. Click on the Audio Midi Setup app to open.
 
-![Image of BlackHole Audio Driver](../Images/BlackHole.png)
+![Image of BlackHole Audio Driver](blob/master/Images/BlackHole.png)
 
 ### 2. Open Audio Devices Window
 If the `Audio Devices` window does not immediately appear when opening `Audio MIDI Setup` select `Audio Devices` from the `Windows` drop down menu in `Audio MIDI Setup`.
