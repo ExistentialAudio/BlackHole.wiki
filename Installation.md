@@ -1,4 +1,4 @@
-## Easy Installation Instructions
+## Installation Instructions
 
 1. Download latest installer [BlackHole.vx.x.x.pkg](https://github.com/ExistentialAudio/BlackHole/releases)
 
