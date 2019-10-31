@@ -9,19 +9,17 @@ Open Xcode
 
 In the menu bar on the top click on `Source Control` -> `Clone`
 
-Paste `https://github.com/ExistentialAudio/BlackHole.git` in the 
+Paste `https://github.com/ExistentialAudio/BlackHole.git` in the search bar
 
 Click download and choose a download location.
 
-### 3. Open BlackHole
+### 3. Build BlackHole
 
 In the `BlackHole` folder open `BlackHole.xcodeproj` with Xcode
 
-### 4. Build BlackHole
+Near the top left click the play icon to build.
 
-Near the top click `build`
-
-### 5. Install
+### 4. Install
 
 Right click on `BlackHole.driver` and select `Show in Finder`
 
