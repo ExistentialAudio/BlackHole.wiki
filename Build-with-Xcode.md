@@ -24,5 +24,7 @@ Near the top click `build`
 ### 5. Install
 
 Right click on `BlackHole.driver` and select `Show in Finder`
+
 Copy `BlackHole.driver` and paste in `Library/Audio/Plug-Ins/HAL/`
+
 Restart CoreAudio with Terminal command `sudo killall coreaudiod`
