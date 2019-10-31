@@ -13,11 +13,11 @@ Each version of BlackHole needs to have a unique UID. In theory there is no limi
 
 ### 2. Modify
 
-Make any additional modifications to the driver such as number of channels or driver latency. 
+Make any additional modifications to the driver such as [number of channels](https://github.com/ExistentialAudio/BlackHole/wiki/Change-the-Number-of-Channels) or [driver latency](https://github.com/ExistentialAudio/BlackHole/wiki/Adjust-Driver-Latency). 
 
 ### 3. Build
 
-Build driver in Xcode
+[Build driver in Xcode](https://github.com/ExistentialAudio/BlackHole/wiki/Build-with-Xcode)
 
 ### 4. Install
 
