@@ -1,1 +1,18 @@
-Under construction
+
+
+**CAUTION: DAW support is limited with over 256 channels. Proceed at your own risk.**
+
+In theory there is no limit to the number of channels that BlackHole can support. DAWs have hard limits and some will not function if a driver is above their supported limit. 
+
+### 1. Modify code
+
+In `BlackHole.h` change `NUMBER_OF_CHANNELS` to the desired number.
+
+`#define    NUMBER_OF_CHANNELS    16`
+
+### 2. Build and Install
+
+[Build with Xcode](Build-with-Xcode)
+
+
+
