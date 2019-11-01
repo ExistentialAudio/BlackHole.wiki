@@ -18,7 +18,7 @@ Click the red record button.
 
 Check `System Preferences` -> `Security & Privacy` -> `Privacy` -> `Microphone` to make sure your Audacity has microphone access.
 
-![Microphone Access](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/MicrophoneAccess.png)
+![Microphone Access](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityMicrophoneAccess.png)
 
 If Audacity is not listed. Try the following.
 
