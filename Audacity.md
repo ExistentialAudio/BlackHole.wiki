@@ -1,6 +1,10 @@
 **WARNING: [Audacity is not compatible with Catalina](https://www.audacityteam.org/macos-10-15-catalina-is-not-yet-supported-by-audacity/)**
 
-![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity.png)
+## Recording
+
+Set audio device in `Audacity` to `CoreAudio` `BlackHole` `2 (Stereo) Recording Channels`
+
+![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/Audacity/audacityrecording.png)
 
 ## Troubleshooting
 
