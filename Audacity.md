@@ -9,6 +9,7 @@ Set audio device in `Audacity` to `CoreAudio` `BlackHole` `2 (Stereo) Recording 
 
 ### 2. Record
 Click the red record button.
+
 ![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityTransport.png)
 
 ## Troubleshooting
