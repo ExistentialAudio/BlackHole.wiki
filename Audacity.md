@@ -5,12 +5,14 @@
 ### 1. Set Input Audio Device 
 Set audio device in `Audacity` to `CoreAudio` `BlackHole` `2 (Stereo) Recording Channels`
 
-![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityRecording.png)
+![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityInput.png)
 
 ### 2. Record
 Click the red record button.
 
 ![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityTransport.png)
+
+![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity/AudacityRecording.png)
 
 ## Troubleshooting
 
