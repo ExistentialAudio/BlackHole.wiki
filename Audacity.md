@@ -1,10 +1,14 @@
 **WARNING: [Audacity is not compatible with Catalina](https://www.audacityteam.org/macos-10-15-catalina-is-not-yet-supported-by-audacity/)**
 
+![Audacity](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/audacity.png)
+
 ## Troubleshooting
 
 ### No sound is coming through BlackHole into Audacity.
 
 Check `System Preferences` -> `Security & Privacy` -> `Privacy` -> `Microphone` to make sure your Audacity has microphone access.
+
+![Microphone Access](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/DAWs/MicrophoneAccess.png)
 
 If Audacity is not listed. Try the following.
 
