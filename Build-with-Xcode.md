@@ -11,7 +11,7 @@ In the menu bar on the top click on `Source Control` -> `Clone`
 
 Paste `https://github.com/ExistentialAudio/BlackHole.git` in the search bar
 
-Click download and choose a download location.
+Click `Clone` and choose a download location.
 
 ### 3. Build BlackHole
 
