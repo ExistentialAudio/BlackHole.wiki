@@ -12,10 +12,7 @@
 ### Application Specific Setup
 
 - [Audacity](Audacity)
-- [Cubase](Cubase)
 - [Logic Pro X](Logic-Pro-X)
-- [OBS](OBS)
-- [Pro Tools](Pro-Tools)
 
 ### Advanced Customization
 
