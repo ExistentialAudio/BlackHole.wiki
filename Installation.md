@@ -20,5 +20,3 @@
 ![](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/Installation/4.png)
 ![](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/Installation/5.png)
 ![](https://github.com/ExistentialAudio/BlackHole/blob/master/Images/Installation/6.png)
-
-5. Restart Computer (Catalina Only)
