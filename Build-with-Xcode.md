@@ -13,7 +13,10 @@ Paste `https://github.com/ExistentialAudio/BlackHole.git` in the search bar
 
 Click `Clone` and choose a download location.
 
+
 ### 3. Build BlackHole
+
+NOTE: If you are having issues with signing unselect `Automatically manage signing` and make sure `Team` is set to `none`. 
 
 In the `BlackHole` folder open `BlackHole.xcodeproj` with Xcode
 
