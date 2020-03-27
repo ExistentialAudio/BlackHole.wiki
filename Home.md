@@ -1,4 +1,4 @@
-## Wiki Contents
+## BlackHole Wiki Contents
 
 ### Setup
 - [Installation](Installation)
