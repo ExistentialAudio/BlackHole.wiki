@@ -1,14 +1,19 @@
 ## Uninstallation Instructions
+1. Close all your audio devices, including **‘Audio MIDI setup’** and ’Sound’ in your **‘System Settings’**
+2. Open your iTerm terminal
 
-1. Open Terminal
-2. Close all audio applications
-3. Run `sudo rm -R /Library/Audio/Plug-Ins/HAL/BlackHole.driver`
-4. Run `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
+3. Go to the directory where the driver is located
+`cd /Library/Audio/Plug-Ins/HAL`
 
-OR
 
-1. Delete `BlackHole.driver` from `/Library/Audio/Plug-Ins/HAL/` 
+4. Check if the driver is there. You should see the directory **‘BlackHole.driver’**
+`ls`
 
-NOTE: `~/Library` and `/Library` are not the same folder.
 
-2. Restart computer
+5. remove the directory **‘BlackHole.driver’**
+`sudo rm -rf BlackHole.driver`
+
+6. restart the core audio driver
+`sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
+
+7. Check your system preferences and / or audio midi setup.  You should not see the BlackHole driver anymore.
