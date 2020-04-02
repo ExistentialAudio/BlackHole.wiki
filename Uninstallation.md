@@ -1,6 +1,6 @@
 ## Uninstallation Instructions
 1. Close all your audio devices, including **‘Audio MIDI setup’** and ’Sound’ in your **‘System Settings’**
-2. Open your iTerm terminal
+2. Open your terminal
 
 3. Go to the directory where the driver is located
 `cd /Library/Audio/Plug-Ins/HAL`
