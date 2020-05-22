@@ -38,6 +38,6 @@ In the new Multi-Output device you just created select the audio devices that yo
 
 Unfortunately macOS does not support changing the volume of a Multi-Output device but you can set the volume of individual devices in Audio MIDI Setup. 
 
-### System Audio Stops When Switching To MultiOutput Device.
+### Audio and video won't play when using a MultiOutput Device.
 
 Due to issues with macOS the Build-in Output (sometimes called MacBook Pro Speakers or similar) must be enabled and listed as the top device in the Multi-Output. If BlackHole is listed first simply uncheck and recheck the box under Use to change the order.
