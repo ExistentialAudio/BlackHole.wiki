@@ -1,4 +1,10 @@
 ## Uninstallation Instructions
+
+These are instructions for manually uninstalling BlackHole.
+You can also uninstall by downloading and running the uninstaller. [Download Uninstaller](https://existential.audio/downloads/BlackHoleUninstaller.pkg)
+
+
+
 1. Close all your audio devices, including **‘Audio MIDI setup’** and ’Sound’ in your **‘System Settings’**
 2. Open your terminal
 
