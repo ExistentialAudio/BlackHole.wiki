@@ -17,9 +17,9 @@ You can also uninstall by downloading and running the uninstaller. [Download Uni
 
 
 5. remove the directory **‘BlackHoleXch.driver’**
-`sudo rm -rf BlackHole2ch.driver` to remove the 2ch version.
-`sudo rm -rf BlackHole16.driver` to remove the 16ch version.
-`sudo rm -rf BlackHole.driver` to remove older versions.
+- `sudo rm -rf BlackHole2ch.driver` to remove the 2ch version.
+- `sudo rm -rf BlackHole16.driver` to remove the 16ch version.
+- `sudo rm -rf BlackHole.driver` to remove older versions.
 
 6. restart the core audio driver
 `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
