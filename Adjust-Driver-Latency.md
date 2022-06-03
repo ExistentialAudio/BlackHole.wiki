@@ -9,4 +9,4 @@ In `BlackHole.h` change `LATENCY_FRAME_SIZE` to the desired driver latency in sa
 
 ### 2. Build and Install
 
-[Build with Xcode](build-with-xcode)
+[Build with Xcode](Build-with-Xcode)

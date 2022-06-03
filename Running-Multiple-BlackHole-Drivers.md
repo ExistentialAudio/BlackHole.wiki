@@ -1,6 +1,7 @@
 It is possible to run multiple versions of BlackHole simultaneously with minor modifications. 
 
 ### 1. Change UIDs
+
 In `BlackHole.h` change the following UID to a different `string`.
 
 ```
@@ -13,11 +14,11 @@ Each version of BlackHole needs to have a unique UID. In theory there is no limi
 
 ### 2. Modify
 
-Make any additional modifications to the driver such as [number of channels](https://github.com/ExistentialAudio/BlackHole/wiki/Change-the-Number-of-Channels) or [driver latency](https://github.com/ExistentialAudio/BlackHole/wiki/Adjust-Driver-Latency). 
+Make any additional modifications to the driver such as [number of channels](Change-the-Number-of-Channels) or [driver latency](Adjust-Driver-Latency). 
 
 ### 3. Build
 
-[Build driver in Xcode](https://github.com/ExistentialAudio/BlackHole/wiki/Build-with-Xcode)
+[Build driver in Xcode](Build-with-Xcode).
 
 ### 4. Install
 
