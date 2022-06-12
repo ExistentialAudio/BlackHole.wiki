@@ -14,9 +14,11 @@ You can also uninstall by downloading and running the uninstaller. [Download Uni
 4. Check if the driver is there. You should see the directory **‘BlackHole.driver’** when running `ls`.
 
 5. Remove the directory **‘BlackHoleXch.driver’**.
-
+   
    `sudo rm -rf BlackHole2ch.driver` to remove the 2ch version.
+   
    `sudo rm -rf BlackHole16ch.driver` to remove the 16ch version.
+   
    `sudo rm -rf BlackHole.driver` to remove older versions.
 
 6. Restart the core audio driver.
