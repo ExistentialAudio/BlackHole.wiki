@@ -23,6 +23,6 @@ In the lower left hand corner of the `Audio Devices` click the `+` icon. Select 
 ### 4. Select Devices
 In the new Aggregate device you just created select the audio devices that you want to output audio. It is highly recommended you enable `Drift Correction` for all devices except the Clock Source device.
 
-**IMPORTANT: Due to issues with macOS the Built-in Output must be enabled and listed as the top device in the Aggregate**
+**IMPORTANT: Due to issues with macOS the Built-in Output or Built-in Microphone must be enabled and listed as the top device in the Aggregate**
 
 ![Aggregate Device Options](Images/Aggregate/5.png)
