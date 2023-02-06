@@ -8,7 +8,7 @@
 
 - [Multi-Output-Device](Multi-Output-Device)
 - [Aggregate Device](Aggregate-Device)
-- [Adjust virtual clock](Adjust-Virtual-Clock)
+- [Adjust Virtual Clock](Adjust-Virtual-Clock)
 
 ### Application Specific Setup
 
