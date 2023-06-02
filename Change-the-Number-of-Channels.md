@@ -8,7 +8,7 @@ If you are dealing with a high channel count you may want to modify the driver l
 
 ### 1. Modify code
 
-In `BlackHole.h` change `kNumber_Of_Channels` to the desired number.
+In `BlackHole.c` change `kNumber_Of_Channels` to the desired number.
 
 `#define    kNumber_Of_Channels    16`
 
