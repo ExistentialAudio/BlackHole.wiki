@@ -3,7 +3,7 @@ If you are dealing with a high channel count you may want to modify the driver l
 ## Instructions
 ### 1. Modify code
 
-In `BlackHole.h` change `LATENCY_FRAME_SIZE` to the desired driver latency in samples. 
+In `BlackHole.c` change `LATENCY_FRAME_SIZE` to the desired driver latency in samples. 
 
 `#define    LATENCY_FRAME_SIZE    0`
 
