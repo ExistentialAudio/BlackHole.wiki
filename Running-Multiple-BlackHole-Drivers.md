@@ -2,7 +2,7 @@ It is possible to run multiple versions of BlackHole simultaneously with minor m
 
 ### 1. Change UIDs
 
-In `BlackHole.h` change the following UID to a different `string`.
+In `BlackHole.c` change the following UID to a different `string`.
 
 ```
 #define    kBox_UID            "BlackHole_UID"
