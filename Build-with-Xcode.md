@@ -24,7 +24,7 @@ Near the top left click the play icon to build.
 
 ### 4. Install
 
-Right click on `BlackHole.driver` and select `Show in Finder`
+From the menu select `Product>Show Build Folder in Finder`
 
 Copy `BlackHole.driver` and paste in `Library/Audio/Plug-Ins/HAL/`
 
