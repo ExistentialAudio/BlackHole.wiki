@@ -1,19 +1,20 @@
 ## Uninstallation Instructions
 
 These are instructions for manually uninstalling BlackHole.
-You can also uninstall by downloading and running the uninstaller. [Download Uninstaller](https://existential.audio/downloads/BlackHoleUninstaller.pkg)
 
-1. Close all your audio devices, including **‘Audio MIDI setup’** and ’Sound’ in your **‘System Settings’**.
+You can also uninstall by downloading and running the automated uninstaller: [Download Uninstaller](https://existential.audio/downloads/BlackHoleUninstaller.pkg).
+
+1. Close all audio applications, including **Audio MIDI Setup** and the **System Settings** app (System Preferences on older versions of macOS).
 
 2. Open the terminal (Terminal.app).
 
-3. Go to the directory where the driver is located.
+3. Change to the directory where the driver is located.
 
    `cd /Library/Audio/Plug-Ins/HAL`
 
-4. Check if the driver is there. You should see the directory **‘BlackHoleXch.driver’** when running `ls`, where X is the number of channels.
+4. Check if the driver is present in that directory. When running `ls` it should show a bundle with the name `BlackHoleXch.driver` , where `X` is the number of channels.
 
-5. Remove the directory **‘BlackHoleXch.driver’**. You will need to enter your user account password after entering the command.
+5. Remove the directory `BlackHoleXch.driver`. You will need to use elevated user privileges (`sudo`) which requires you to enter your user account password after entering the command.
    
    `sudo rm -rf BlackHole2ch.driver` to remove the 2ch version.
    
@@ -27,4 +28,4 @@ You can also uninstall by downloading and running the uninstaller. [Download Uni
 
    `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
 
-7. Check your system preferences and/or Audio MIDI Setup. You should not see the BlackHole driver anymore.
+7. Check your system preferences and/or **Audio MIDI Setup**. You should not see the BlackHole driver anymore.
