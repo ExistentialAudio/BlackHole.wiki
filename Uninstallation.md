@@ -26,6 +26,6 @@ You can also uninstall by downloading and running the automated uninstaller: [Do
 
 6. Restart the Core Audio subsystem.
 
-   `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
+   `sudo killall -9 coreaudiod`
 
 7. Check your system preferences and/or **Audio MIDI Setup**. You should not see the BlackHole driver anymore.
