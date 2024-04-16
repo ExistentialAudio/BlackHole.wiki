@@ -31,4 +31,4 @@
 
 - Restart Core Audio with the following Terminal command. It will require entering your user password to complete.
 
-  `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`
+  `sudo killall -9 coreaudiod`
