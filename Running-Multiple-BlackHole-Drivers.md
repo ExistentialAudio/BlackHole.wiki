@@ -26,4 +26,4 @@ Changed the name of `BlackHole.driver` to something unique such as `Blackhole2ch
 
 Copy `.driver` to `Library/Audio/Plug-Ins/HAL/`.
 
-Restart CoreAudio with terminal command `sudo launchctl kickstart -kp system/com.apple.audio.coreaudiod`.
+Restart CoreAudio with terminal command `sudo killall -9 coreaudiod`.
