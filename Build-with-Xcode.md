@@ -21,7 +21,8 @@
 
 - To build, click the play button near the top left of the project window, or use the **⌘B** keyboard shortcut.
 
-> NOTE: If you are having issues with signing unselect **Automatically manage signing** and make sure **Team** is set to **None**.
+> [!NOTE]
+> If you are having issues with signing unselect **Automatically manage signing** and make sure **Team** is set to **None**.
 
 ### 4. Install
 
