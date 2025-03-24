@@ -1,7 +1,3 @@
-## Warning
-
-⚠️ [Audacity is not compatible with Catalina](https://www.audacityteam.org/macos-10-15-catalina-is-not-yet-supported-by-audacity/)
-
 ## Recording
 
 ### 1. Set Input Audio Device 
