@@ -1,19 +1,19 @@
 ## Installation Instructions
 
-1. [Download the latest installer](https://existential.audio/blackhole/?pk_campaign=github&pk_kwd=readme)
+1. [Download the latest installer](https://existential.audio/blackhole/?pk_campaign=github&pk_kwd=readme).
 
-2. Save the installer to your Downloads folder
+2. Save the installer to your Downloads folder.
 
-![](Images/Installation/2.png)
+3. Close all running audio applications.
 
-3. Close all running audio applications
+3. Right-click on package and select Open.
 
-3. Right-click on package and select Open
+   ![](Images/Installation/1.png)
 
-![](Images/Installation/3.png)
+4. Open and install package.
 
-4. Open and install package
+   ![](Images/Installation/2.png)
 
-![](Images/Installation/4.png)
-![](Images/Installation/5.png)
-![](Images/Installation/6.png)
+5. Restart your system when prompted.
+
+   ![](Images/Installation/3.png)
