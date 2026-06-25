@@ -8,12 +8,12 @@
 
 ## 3: Go to `Track` > `New`
 
-<img width="1437" height="68" alt="image23" src="https://github.com/user-attachments/assets/18dada11-89d7-4545-80d1-ed3d4c500d94" />
+<img width="1437" height="75" alt="image23" src="https://github.com/user-attachments/assets/18dada11-89d7-4545-80d1-ed3d4c500d94" />
 
 ## 4: Enable Track Recording on your new track
 
-<img width="1099" height="213" alt="image14" src="https://github.com/user-attachments/assets/c7b2b8a0-b96b-4360-85c7-74250c248b20" />
+<img width="1099" height="230" alt="image14" src="https://github.com/user-attachments/assets/c7b2b8a0-b96b-4360-85c7-74250c248b20" />
 
 ## 5: Click on the `Record` button then press `Play` (spacebar) to start recording.
 
-<img width="1508" height="469" alt="image9" src="https://github.com/user-attachments/assets/4a199449-7580-4c02-9627-ffef4377f10a" />
+<img width="1508" height="480" alt="image9" src="https://github.com/user-attachments/assets/4a199449-7580-4c02-9627-ffef4377f10a" />
