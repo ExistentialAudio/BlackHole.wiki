@@ -14,6 +14,7 @@
 
 - [Audacity](Audacity)
 - [Logic Pro X](Logic-Pro-X)
+- [Audacity-(2026-Updated)](Audacity-(2026-Updated))
 
 ### Advanced Customization
 
