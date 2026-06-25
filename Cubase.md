@@ -10,6 +10,6 @@
 
 <img width="1552" height="466" alt="image21" src="https://github.com/user-attachments/assets/492cd38c-c2e1-4f9b-9203-a4bf20f234da" />
 
-## 4: Press ‘Record’ to start recording the audio sent to `BlackHole`.
+## 4: Press `Record` to start recording the audio sent to `BlackHole`.
 
 <img width="1508" height="466" alt="image20" src="https://github.com/user-attachments/assets/68857655-c98b-4b28-9db7-89753e12d46b" />
