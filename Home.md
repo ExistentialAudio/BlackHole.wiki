@@ -14,7 +14,12 @@
 
 - [Audacity](Audacity)
 - [Logic Pro X](Logic-Pro-X)
-- [Audacity-(2026-Updated)](Audacity-(2026-Updated))
+- [Audacity (2026 Updated)](Audacity-(2026-Updated))
+- [Ableton](Ableton)
+- [Pro Tools (2026 Updated)](Pro-Tools)
+- [Cubase](Cubase)
+- [Logic Pro](Logic-Pro)
+- [GarageBand](GarageBand)
 
 ### Advanced Customization
 
