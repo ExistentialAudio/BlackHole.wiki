@@ -2,7 +2,7 @@
 
 <img width="1999" height="592" alt="image15" src="https://github.com/user-attachments/assets/50bd8a9b-3b87-4f75-aed1-ae688c0c4826" />
 
-## 2: Set Recording Device to _**BlackHole**_ and Channels to **2 (Stereo)**.
+## 2: Set Recording Device to _`BlackHole`_ and Channels to `2 (Stereo)`.
 
 <img width="1999" height="592" alt="image16" src="https://github.com/user-attachments/assets/2d065585-efcb-4aa3-8c60-c03324910df7" />
 
