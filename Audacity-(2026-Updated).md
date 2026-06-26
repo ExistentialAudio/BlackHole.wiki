@@ -9,3 +9,17 @@
 ## 3: Given that you’ve already configured the audio you want to send to BlackHole, you may start recording from that audio source. It should appear like this:
 
 <img width="1552" height="491" alt="image18" src="https://github.com/user-attachments/assets/7396cda9-6025-4585-b217-de8c4656c5d3" />
+
+## Troubleshooting
+
+### No sound is coming through BlackHole into Audacity.
+
+Check `System Preferences` -> `Security & Privacy` -> `Privacy` -> `Microphone` to make sure your Audacity has microphone access.
+
+<img width="780" height="685" alt="AudacityMicrophoneAccess" src="https://github.com/user-attachments/assets/0b6c5e8e-8eb9-44fd-9c97-05cb25857cd7" />
+
+If Audacity is not listed. Try the following.
+
+1. Place Audacity in the downloads folder.
+2. Open Audacity
+3. Grant access to use the microphone.
