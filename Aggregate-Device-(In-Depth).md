@@ -1,6 +1,6 @@
 # What is an Aggregate Device?
 
-An Aggregate Device is a virtual audio device in macOS that combines two or more audio devices into a single input. This allows applications that can normally select only one audio device to access multiple devices simultaneously.
+An `Aggregate Device` is a virtual audio device in macOS that combines two or more audio devices into a single input. This allows applications that can normally select only one audio device to access multiple devices simultaneously.
 
 # Common Uses for Aggregate Devices
 
@@ -26,13 +26,13 @@ These sources will be combined into a single Aggregate Device and recorded in Au
 
 ## 1: Open Audio MIDI Setup.
 
-Launch Audio MIDI Setup from Applications.
+Launch `Audio MIDI Setup` from `Applications`.
 
 ![Audio MIDI Setup](https://github.com/user-attachments/assets/46c2daba-3790-4222-a675-b8bef12f0a7a)
 
-## 2: Create an Aggregate Device
+## 2: Create an `Aggregate Device`
 
-Click the + button in the lower-left corner and select Create Aggregate Device.
+Click the `+` button in the lower-left corner and select `Create Aggregate Device`.
 
 ![Aggregate Device](https://github.com/user-attachments/assets/c0d05933-6d70-4a3e-9d7b-b806ffd572bc)
 
@@ -43,32 +43,32 @@ Select the audio devices you want to combine:
 * MacBook Microphone (Channel 1)
 * BlackHole (Channels 2 and 3)
 
-Enable Drift Correction for BlackHole to help maintain synchronization between devices.
+Enable `_Drift Correction_` for `BlackHole` to help maintain synchronization between devices.
 
 ![Customize Aggregate Device](https://github.com/user-attachments/assets/4efca45f-b5d6-44ae-9210-4ca3c5a4cf10)
 
 ## 4: Configure Audacity
 
-Open Audacity (or any DAW/recording app of your preference), and customize your audio setup. For this app, we will open Preferences.
+Open `Audacity` (or any DAW/recording app of your preference), and customize your audio setup. For this app, we will open `Preferences`.
 
 ![Configure Audacity](https://github.com/user-attachments/assets/31aa466d-f74c-4699-8b53-5add1dbdaa6a)
 
 ## 5: Select the Aggregate Device
 
-Under Recording Device (sometimes called Audio Input Device in other applications), select the Aggregate Device you just created.
+Under `Recording Device` (sometimes called `Audio Input Device` in other applications), select the Aggregate Device you just created.
 
 ![Configure Audacity](https://github.com/user-attachments/assets/d304b8a6-5fe4-46c8-83e8-d3bfd48c3935)
 
 ## 6: Select the Appropriate Recording Channels
 
 Go to:
-Audio Setup → Recording Channels
+`Audio Setup` → `Recording Channels`
 Choose the number of channels required for your setup.
-Important: Aggregate Devices do not automatically mix all sources together. Instead, they expose all channels from all included devices.
+**Important**: Aggregate Devices do not automatically mix all sources together. Instead, they expose all channels from all included devices.
 For example:
 
-* Selecting Mono (1 Channel) records only the first channel.
-* Selecting Stereo (2 Channels) records only the first two channels.
+* Selecting `Mono` (1 Channel) records only the first channel.
+* Selecting `Stereo` (2 Channels) records only the first two channels.
 
 The correct channel count depends on how many channels are provided by each device in your Aggregate Device.
 
@@ -88,7 +88,7 @@ Start recording and verify that both your microphone and system audio are receiv
 
 While Aggregate Devices are powerful, they can introduce some challenges:
 
-* Clock synchronization issues between devices can cause clicks, pops, or audio drift over time. Click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Adjust-Virtual-Clock) to learn more.
+* `Clock synchronization` issues between devices can cause clicks, pops, or audio drift over time. Click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Adjust-Virtual-Clock) to learn more.
 * Devices running at different sample rates may fail to work correctly together.
 * Some applications may not properly recognize or map Aggregate Device channels.
 * Additional configuration is often required to determine which channels belong to which device.
