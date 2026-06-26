@@ -13,11 +13,10 @@
 ### Application Specific Setup
 
 - [Audacity](Audacity)
-- [Logic Pro X](Logic-Pro-X)
 - [Ableton](Ableton)
 - [Pro Tools](Pro-Tools)
 - [Cubase](Cubase)
-- [Logic Pro (2026 Updated)](Logic-Pro)
+- [Logic Pro](Logic-Pro)
 - [GarageBand](GarageBand)
 
 ### Advanced Customization
