@@ -14,13 +14,13 @@
 
 Press `Command`+ `Space` in your Mac to open `Spotlight Search` and look for `Audio Midi Setup`, then open it.
 
-<img width="712" height="542" alt="image11" src="https://github.com/user-attachments/assets/4f65332b-5318-4fe7-88ab-1b6dbdb28159" />
+![Audio MIDI Setup](https://github.com/user-attachments/assets/4f65332b-5318-4fe7-88ab-1b6dbdb28159)
 
 ## 1.2: Create a Multi-Output Device
 
 In the bottom-left corner of the _Audio MIDI Setup_ window, click the “`+`” (Add) button , then select `Create Multi-Output Device` from the menu.
 
-<img width="554" height="360" alt="image6" src="https://github.com/user-attachments/assets/eb32bfea-4c22-4214-85a1-d90dea5ddab1" />
+![Multi-Output Device](https://github.com/user-attachments/assets/eb32bfea-4c22-4214-85a1-d90dea5ddab1)
 
 ## 1.3: Configure the Multi-Output Device
 
@@ -31,7 +31,7 @@ In the list of audio devices, check the boxes for:
 
 _Note, please enable `Drift Correction` for `BlackHole` to help keep audio playback synchronized across devices._
 
-<img width="912" height="592" alt="image10" src="https://github.com/user-attachments/assets/a73ff198-3607-4394-896e-bbec7c27d74d" />
+![Configure Multi-Output Device](https://github.com/user-attachments/assets/a73ff198-3607-4394-896e-bbec7c27d74d)
 
 ## 1.4: Set Multi-Output Device as System Output
 
@@ -39,7 +39,7 @@ _Note, please enable `Drift Correction` for `BlackHole` to help keep audio playb
 * Go to `Sound`.
 * Under `Output`, select Multi-Output Device as your system audio output
 
-<img width="827" height="921" alt="image3" src="https://github.com/user-attachments/assets/d124a4e8-0397-43f5-bc98-3853523d6b9c" />
+![System Output](https://github.com/user-attachments/assets/d124a4e8-0397-43f5-bc98-3853523d6b9c)
 
 # 2. DAW and OBS setup
 
@@ -47,13 +47,13 @@ _Note, please enable `Drift Correction` for `BlackHole` to help keep audio playb
 
 Launch your chosen DAW (e.g., Ableton Live), and open the `Settings`/ `Preferences` menu.
 
-<img width="1999" height="382" alt="image8" src="https://github.com/user-attachments/assets/5c0e07e0-03d6-4b2d-b980-22b16eef42c8" />
+![DAW Settings](https://github.com/user-attachments/assets/5c0e07e0-03d6-4b2d-b980-22b16eef42c8)
 
 ## 2.2: Select the Multi-Output Device
 
 Locate the `Audio Output Device` setting, and set the output device to `Multi-Output Device`.
 
-<img width="596" height="608" alt="image9" src="https://github.com/user-attachments/assets/87788ef7-f687-47e1-b20f-c9aae3978fe5" />
+![Select Multi-Output Device](https://github.com/user-attachments/assets/87788ef7-f687-47e1-b20f-c9aae3978fe5)
 
 ## 2.3: Test Audio Playback
 
@@ -62,6 +62,8 @@ Load an audio file or project in your DAW, then press play to confirm that audio
 ## 2.4: Add BlackHole in OBS
 
 Open `OBS Studio`, and in the `Sources` panel, click the “`+`” (Add) button, then select “`Audio Input Capture`”.
+
+![OBS Studio](https://github.com/user-attachments/assets/d99256eb-bd3e-4549-a272-c8a1b5155304)
 
 ## 2.5: Create a New Audio Input Source
 
