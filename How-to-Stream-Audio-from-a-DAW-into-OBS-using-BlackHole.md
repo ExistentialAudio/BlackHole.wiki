@@ -69,25 +69,25 @@ Open `OBS Studio`, and in the `Sources` panel, click the “`+`” (Add) button,
 
 Name your new Audio Input Device and click ‘OK’ to continue.
 
-<img width="351" height="310" alt="image5" src="https://github.com/user-attachments/assets/d9bd6d9d-f0e8-4788-bb65-d00c5dbcea4e" />
+![Create New Input](https://github.com/user-attachments/assets/d9bd6d9d-f0e8-4788-bb65-d00c5dbcea4e)
 
 ## 2.6: Select BlackHole as Input
 
 In the device list, choose `BlackHole 2ch` as the audio input source, and click ‘`OK`’ to continue.
 
-<img width="832" height="724" alt="image4" src="https://github.com/user-attachments/assets/17db34b6-868d-4a36-827b-7cfd04e3a2a7" />
+![Select New Input](https://github.com/user-attachments/assets/17db34b6-868d-4a36-827b-7cfd04e3a2a7)
 
 ## 2.7: Confirm Audio is Reaching OBS
 
 While the audio in your DAW is playing, you should see the audio meter moving for your newly added BlackHole input.
 
-<img width="1999" height="534" alt="image12" src="https://github.com/user-attachments/assets/ceb95420-a911-4b14-9f75-6f722b7f93f9" />
+![Confirm Audio](https://github.com/user-attachments/assets/ceb95420-a911-4b14-9f75-6f722b7f93f9)
 
 ## 2.8: Add Your Microphone
 
 In the `Sources` panel, click “`+`” (Add) again, select `Audio Input Capture`, and name the source accordingly (e.g., _Microphone_) then click `OK`. Select your preferred microphone device and confirm.
 
-<img width="832" height="724" alt="image7" src="https://github.com/user-attachments/assets/d68e8e43-b784-4362-b680-1546abcfb651" />
+![Add Microphone](https://github.com/user-attachments/assets/d68e8e43-b784-4362-b680-1546abcfb651)
 
 ## 2.9: Verify Audio Setup
 
@@ -96,6 +96,6 @@ Keep playing audio from your DAW, and speak into your microphone at the same tim
 * Audio levels moving for your DAW (BlackHole)
 * Audio levels moving for your microphone
 
-<img width="257" height="215" alt="image2" src="https://github.com/user-attachments/assets/e55f5090-2f91-4833-8037-4f509b77a0ce" />
+![Verify Audio Setup](https://github.com/user-attachments/assets/e55f5090-2f91-4833-8037-4f509b77a0ce)
 
 This confirms that both your system audio and microphone are working correctly in OBS. Congratulations!
