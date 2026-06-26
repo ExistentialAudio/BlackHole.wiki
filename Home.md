@@ -18,6 +18,7 @@
 - [Cubase](Cubase)
 - [Logic Pro](Logic-Pro)
 - [GarageBand](GarageBand)
+- [Daw to OBS via BlackHole](How-to-Stream-Audio-from-a-DAW-into-OBS-using-BlackHole)
 
 ### Advanced Customization
 
