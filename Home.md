@@ -14,7 +14,6 @@
 
 - [Audacity](Audacity)
 - [Logic Pro X](Logic-Pro-X)
-- [Audacity (2026 Updated)](Audacity-(2026-Updated))
 - [Ableton](Ableton)
 - [Pro Tools](Pro-Tools)
 - [Cubase](Cubase)
