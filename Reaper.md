@@ -8,7 +8,7 @@ Click the `+` button and select `Create Aggregate Device`.
 
 ![Aggregate Device](https://github.com/user-attachments/assets/fe77b734-9e40-4af0-845e-d5a40ba245a8)
 
-`Note: You can add `BlackHole 2ch` and your speakers to the Aggregate Device. If you'd also like to record your microphone, add it as well. Your setup should look similar to the screenshot below.`
+_Note: You can add BlackHole 2ch and your speakers to the Aggregate Device. If you'd also like to record your microphone, add it as well. Your setup should look similar to the screenshot below._
 
 ![Aggregate Device Setup](https://github.com/user-attachments/assets/ceff8d92-7b4a-47d9-b37c-80961141e0f9)
 
