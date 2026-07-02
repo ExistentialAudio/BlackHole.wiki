@@ -8,11 +8,11 @@ Open `Audio MIDI Setup`.
 
 Click the `+` button and select `Create Aggregate Device`.
 
-![Aggregate Device](https://github.com/user-attachments/assets/29385a6b-6d24-4114-b97f-088db422ec3b)
+![Aggregate Device](https://github.com/user-attachments/assets/58081fdf-3f1f-4681-b142-843207337950)
 
 _Note: You can add BlackHole 2ch and your speakers to the Aggregate Device. If you'd also like to record your microphone, add it as well. Your setup should look similar to the screenshot below._
 
-![Aggregate Device Setup](https://github.com/user-attachments/assets/b6d76679-a5d3-43e8-8aa3-44838d98d7f7)
+![Aggregate Device Setup](https://github.com/user-attachments/assets/93f64cb1-7814-44ed-90e9-728f5b71b39a)
 
 Enable `Drift Correction` for all devices except the Clock Source device.
 
