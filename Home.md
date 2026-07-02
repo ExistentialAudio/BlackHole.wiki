@@ -13,7 +13,7 @@
 
 ### Application Specific Setup
 
-- [Audacity](Audacity)
+- [Audacity](Recording-BlackHole-with-Audacity)
 - [Ableton](Ableton)
 - [Pro Tools](Pro-Tools)
 - [Cubase](Cubase)
