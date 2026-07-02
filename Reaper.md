@@ -2,17 +2,17 @@
 
 Open `Audio MIDI Setup`.
 
-![Audio MIDI Setup](https://github.com/user-attachments/assets/6eaa5dc3-c16f-4eb4-8a9d-1cf8f7a57335)
+![Audio MIDI Setup](https://github.com/user-attachments/assets/6fc82b58-c80d-451d-b0da-2d476f99cd95)
 
 Click the `+` button and select `Create Aggregate Device`.
 
-![Aggregate Device](https://github.com/user-attachments/assets/fe77b734-9e40-4af0-845e-d5a40ba245a8)
+![Aggregate Device](https://github.com/user-attachments/assets/29385a6b-6d24-4114-b97f-088db422ec3b)
 
 _Note: You can add BlackHole 2ch and your speakers to the Aggregate Device. If you'd also like to record your microphone, add it as well. Your setup should look similar to the screenshot below._
 
-![Aggregate Device Setup](https://github.com/user-attachments/assets/ceff8d92-7b4a-47d9-b37c-80961141e0f9)
+![Aggregate Device Setup](https://github.com/user-attachments/assets/b6d76679-a5d3-43e8-8aa3-44838d98d7f7)
 
-It is highly recommended you enable `Drift Correction` for all devices except the Clock Source device.
+Enable `Drift Correction` for all devices except the Clock Source device.
 
 ## 2. Configure REAPER
 
