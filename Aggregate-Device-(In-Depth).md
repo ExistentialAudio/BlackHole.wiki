@@ -34,7 +34,7 @@ Launch `Audio MIDI Setup` from `Applications`.
 
 Click the `+` button in the lower-left corner and select `Create Aggregate Device`.
 
-![Aggregate Device](https://github.com/user-attachments/assets/c0d05933-6d70-4a3e-9d7b-b806ffd572bc)
+![Aggregate Device](https://github.com/user-attachments/assets/7dae6fde-1de1-4ab5-8daf-757057aa288f)
 
 ## 3: Add Your Devices
 
@@ -45,7 +45,7 @@ Select the audio devices you want to combine:
 
 Enable `_Drift Correction_` for `BlackHole` to help maintain synchronization between devices.
 
-![Customize Aggregate Device](https://github.com/user-attachments/assets/4efca45f-b5d6-44ae-9210-4ca3c5a4cf10)
+![Customize Aggregate Device](https://github.com/user-attachments/assets/c261fe04-69f4-43f2-bd80-f7aee3627eb3)
 
 ## 4: Configure Audacity
 
