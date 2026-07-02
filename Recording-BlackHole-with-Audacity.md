@@ -32,8 +32,25 @@ Check `System Preferences` -> `Security & Privacy` -> `Privacy` -> `Microphone` 
 
 ![No Sound](https://github.com/user-attachments/assets/0b6c5e8e-8eb9-44fd-9c97-05cb25857cd7)
 
-If Audacity is not listed. Try the following.
+### If Audacity is not listed. Try the following.
 
 1. Place Audacity in the downloads folder.
 2. Open Audacity
 3. Grant access to use the microphone.
+4. Restart Audacity if necessary.
+
+### The recording device doesn't appear
+
+If BlackHole is not listed as a recording device:
+
+1. Confirm that BlackHole is installed correctly.
+2. Restart Audacity after installing BlackHole.
+3. If necessary, restart your Mac so the virtual audio device is recognized.
+
+### The recording is silent
+
+If Audacity is recording but the waveform is flat:
+
+1. Verify that the application (Audio Output) or system audio (System Settings on your Mac > Sound ) is actually being routed to BlackHole.
+2. Check that the correct BlackHole device (2ch, 16ch, etc.) is selected in Audacity.
+3. Play audio and confirm that BlackHole is receiving a signal before starting the recording.
