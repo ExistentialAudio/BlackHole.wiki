@@ -1,3 +1,11 @@
+Audacity is a free, open-source audio editor that's popular among beginners and professionals alike. It's lightweight, easy to use, and a great choice if you want to record, edit, or learn the basics of audio production without purchasing expensive software.
+
+In this guide, you'll learn how to record audio from BlackHole into Audacity. Whether you're capturing system audio, recording a livestream, or saving audio from another application that's already routed through BlackHole, this setup lets you record the audio directly into Audacity for editing or exporting.
+
+# Before You Begin
+
+This guide assumes that **BlackHole has already been configured as the destination for the audio you want to record.** If you haven't routed your system audio or application audio to BlackHole yet, complete that setup first before continuing.
+
 ## 1. Open Audio Settings
 
 Configure settings by clicking: `Audio Setup` > `Audio Settings`
