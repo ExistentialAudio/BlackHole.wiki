@@ -19,7 +19,7 @@
 - [Cubase](Cubase)
 - [Logic Pro](Logic-Pro)
 - [GarageBand](GarageBand)
-- [Reaper](Reaper)
+- [Reaper](Recording-BlackHole-with-Reaper)
 - [DAW to OBS via BlackHole](How-to-Stream-Audio-from-a-DAW-into-OBS-using-BlackHole)
 
 ### Advanced Customization
