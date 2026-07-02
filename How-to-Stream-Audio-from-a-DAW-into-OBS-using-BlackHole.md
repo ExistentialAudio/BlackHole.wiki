@@ -20,7 +20,7 @@ Press `Command`+ `Space` in your Mac to open `Spotlight Search` and look for `Au
 
 In the bottom-left corner of the _Audio MIDI Setup_ window, click the “`+`” (Add) button , then select `Create Multi-Output Device` from the menu.
 
-![Multi-Output Device](https://github.com/user-attachments/assets/eb32bfea-4c22-4214-85a1-d90dea5ddab1)
+![Multi-Output Device](https://github.com/user-attachments/assets/79d2ce27-734a-44c2-9bf2-148e3c579d58)
 
 ## 1.3: Configure the Multi-Output Device
 
@@ -31,7 +31,7 @@ In the list of audio devices, check the boxes for:
 
 _Note, please enable `Drift Correction` for `BlackHole` to help keep audio playback synchronized across devices._
 
-![Configure Multi-Output Device](https://github.com/user-attachments/assets/a73ff198-3607-4394-896e-bbec7c27d74d)
+![Configure Multi-Output Device](https://github.com/user-attachments/assets/076ca103-d16f-4b66-9975-88dec7e4455d)
 
 ## 1.4: Set Multi-Output Device as System Output
 
