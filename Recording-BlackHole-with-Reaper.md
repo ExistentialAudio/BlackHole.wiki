@@ -1,3 +1,7 @@
+If you're using BlackHole to route your Mac's system audio into REAPER, this guide will show you how to set everything up. By the end, you'll be able to record system audio, play it back through your speakers, and optionally record your microphone at the same time using an Aggregate Device.
+
+To learn more about Aggregate Devices, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Aggregate-Device-(In-Depth)).
+
 ## 1. Create an Aggregate Device
 
 Open `Audio MIDI Setup`.
