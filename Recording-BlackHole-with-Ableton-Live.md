@@ -1,5 +1,3 @@
-Ableton Live is a powerful digital audio workstation (DAW) used for music production, recording, live performance, and audio editing. Whether you're capturing system audio, recording a livestream, or importing audio from another application, Ableton Live makes it easy to record and work with high-quality audio.
-
 This guide shows you how to record audio from BlackHole into Ableton Live. Once your audio is routed to BlackHole, you can record it onto an audio track for editing, mixing, or use in your projects.
 
 # Before You Begin
