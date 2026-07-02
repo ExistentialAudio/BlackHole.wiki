@@ -1,7 +1,5 @@
 If you're using BlackHole to route your Mac's system audio into REAPER, this guide will show you how to set everything up. By the end, you'll be able to record system audio, play it back through your speakers, and optionally record your microphone at the same time using an Aggregate Device.
 
-To learn more about Aggregate Devices, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Aggregate-Device-(In-Depth)).
-
 ## 1. Create an Aggregate Device
 
 Open `Audio MIDI Setup`.
@@ -17,6 +15,8 @@ _Note: You can add BlackHole 2ch and your speakers to the Aggregate Device. If y
 ![Aggregate Device Setup](https://github.com/user-attachments/assets/b6d76679-a5d3-43e8-8aa3-44838d98d7f7)
 
 Enable `Drift Correction` for all devices except the Clock Source device.
+
+_To learn more about Aggregate Devices, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Aggregate-Device-(In-Depth))._
 
 ## 2. Configure REAPER
 
@@ -39,8 +39,6 @@ Click the track's Input selector, then choose:
 Input: Stereo > `Input 1 (BlackHole 2ch) / Input 2 (BlackHole 2ch)`
 
 ![Input Selector](https://github.com/user-attachments/assets/fdbbd9ea-951d-4b63-b2f4-e2210ba0d3c7)
-
-_**Optional**: If you added your microphone to the Aggregate Device, create another track and select Input: Mono, then choose your microphone as the input._
 
 ## 4. Prepare the Track for Recording
 
@@ -76,3 +74,4 @@ REAPER will begin recording the system audio being sent to BlackHole 2ch.
 
 ![Start Recording](https://github.com/user-attachments/assets/b6f5149f-6673-4851-9122-629201f57124)
 
+_**Optional**: If you added your microphone to the Aggregate Device, create another track and select Input: Mono, then choose your microphone as the input._
