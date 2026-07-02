@@ -14,7 +14,7 @@
 ### Application Specific Setup
 
 - [Audacity](Recording-BlackHole-with-Audacity)
-- [Ableton](Ableton)
+- [Ableton Live](Recording-BlackHole-with-Ableton-Live)
 - [Pro Tools](Pro-Tools)
 - [Cubase](Cubase)
 - [Logic Pro](Logic-Pro)
