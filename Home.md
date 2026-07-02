@@ -15,7 +15,7 @@
 
 - [Audacity](Recording-BlackHole-with-Audacity)
 - [Ableton Live](Recording-BlackHole-with-Ableton-Live)
-- [Pro Tools](Pro-Tools)
+- [Pro Tools](Recording-BlackHole-with-Pro-Tools)
 - [Cubase](Cubase)
 - [Logic Pro](Logic-Pro)
 - [GarageBand](GarageBand)
