@@ -2,7 +2,7 @@ By using BlackHole as the Playback Engine on your Pro Tools, you can record audi
 
 This guide walks you through setting up Pro Tools to record audio from BlackHole. Once configured, you can capture system audio, browser audio, livestreams, or any other audio source that's already being routed through BlackHole.
 
-### Before You Begin
+# Before You Begin
 
 This guide assumes that BlackHole has already been configured as the output device for the audio you want to record. For example, your web browser, media player, or another application should already be sending audio to BlackHole before you begin recording in Pro Tools.
 
