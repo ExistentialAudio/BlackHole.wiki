@@ -40,19 +40,19 @@ In this guide, we're recording audio from a YouTube video whose output has been 
 
 ### No audio is being recorded
 
-* Make sure BlackHole 2ch is selected as the Audio Input Device in Ableton Live.
+* Make sure **BlackHole 2ch** is selected as the **Audio Input Device** in **Ableton Live**.
 * Verify that the audio track is armed for recording.
 * Confirm that the track's input is set to 1/2 Stereo.
-* Check that the source application is actually sending audio to BlackHole.
+* Check that the source application is actually sending audio to **BlackHole**.
 
 ### BlackHole doesn't appear as an input device
 
-* Restart Ableton Live after installing BlackHole.
-* If the device still doesn't appear, restart your Mac.
+* Restart **Ableton Live** after installing **BlackHole**.
+* If the device still doesn't appear, _restart your Mac_.
 
 ### Ableton Live doesn't have microphone permission
 
-* Open System Settings (or System Preferences on older macOS versions).
-* Go to Privacy & Security → Microphone.
-* Ensure Ableton Live is allowed to access the microphone.
-* Restart Ableton Live if necessary.
+* Open **System Settings** (or _System Preferences_ on older macOS versions).
+* Go to **Privacy & Security** → **Microphone**.
+* Ensure **Ableton Live** is allowed to access the microphone.
+* Restart **Ableton Live** if necessary.
