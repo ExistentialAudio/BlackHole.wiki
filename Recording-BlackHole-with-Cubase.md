@@ -32,19 +32,19 @@ Press `Record` to start recording the audio sent to `BlackHole`.
 
 ### No audio is being recorded
 
-* Make sure BlackHole 2ch is selected as the Audio Driver in Cubase.
-* Ensure the application or system audio is actively being routed to BlackHole.
+* Make sure **BlackHole 2ch** is selected as the _Audio Driver_ in **Cubase**.
+* Ensure the application or system audio is actively being routed to **BlackHole**.
 
 ### BlackHole doesn't appear as an Audio Driver
 
-* Restart Cubase after installing BlackHole.
-* If BlackHole still doesn't appear, restart your Mac and launch Cubase again.
+* Restart **Cubase** after installing **BlackHole**.
+* If **BlackHole** still doesn't appear, _restart your Mac_ and launch **Cubase** again.
 
 ### Cubase doesn't have microphone permission
 
-If Cubase cannot access audio input:
+If **Cubase **cannot access audio input:
 
-1. Open System Settings (or System Preferences on older macOS versions).
-2. Go to Privacy & Security → Microphone.
-3. Make sure Cubase is allowed to access the microphone.
-4. Restart Cubase if necessary.
+1. Open **System Settings** (or _System Preferences_ on older macOS versions).
+2. Go to **Privacy & Security** → **Microphone**.
+3. Make sure **Cubase **is allowed to access the microphone.
+4. Restart **Cubase **if necessary.
