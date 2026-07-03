@@ -17,8 +17,8 @@
 - [Ableton Live](Recording-BlackHole-with-Ableton-Live)
 - [Pro Tools](Recording-BlackHole-with-Pro-Tools)
 - [Cubase](Recording-BlackHole-with-Cubase)
-- [Logic Pro](Logic-Pro)
-- [GarageBand](GarageBand)
+- [Logic Pro](Recording-BlackHole-with-Logic-Pro)
+- [GarageBand](Recording-BlackHole-with-GarageBand)
 - [Reaper](Recording-BlackHole-with-Reaper)
 - [DAW to OBS via BlackHole](How-to-Stream-Audio-from-a-DAW-into-OBS-using-BlackHole)
 
