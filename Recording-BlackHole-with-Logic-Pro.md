@@ -26,23 +26,23 @@ You may now start recording from your preferred audio source by clicking on the 
 
 ### No audio is being recorded
 
-* Make sure BlackHole 2ch is selected as the Input Device in Logic Pro.
-* Ensure the application or system audio is actively being routed to BlackHole.
+* Make sure **BlackHole 2ch** is selected as the **Input Device** in **Logic Pro**.
+* Ensure the application or system audio is actively being routed to **BlackHole**.
 
 ### BlackHole doesn't appear as the Input Device
 
-* Restart Logic Pro after installing BlackHole.
-* If BlackHole still doesn't appear, restart your Mac and launch Logic Pro again.
+* Restart **Logic Pro** after installing **BlackHole**.
+* If **BlackHole** still doesn't appear, _restart_ your Mac and launch **Logic Pro** again.
 
 ### Logic Pro doesn't have microphone permission
 
-If Logic Pro cannot access audio input:
+If **Logic Pro** cannot access audio input:
 
-1. Open System Settings (or System Preferences on older macOS versions).
-2. Go to Privacy & Security → Microphone.
-3. Make sure Logic Pro is allowed to access the microphone.
-4. Restart Logic Pro if necessary.
+1. Open **System Settings** (or _System Preferences_ on older macOS versions).
+2. Go to **Privacy & Security** → **Microphone**.
+3. Make sure **Logic Pro** is allowed to access the microphone.
+4. Restart **Logic Pro** if necessary.
 
 ### I can't hear the audio while recording
 
-* You may set-up a Multi Output Device and use it as your system output instead, so the audio you are trying to record gets sent to BlackHole and to your preferred speaker. To learn more about Multi Output Devices, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device).
+* You may set-up a **Multi Output Device** and use it as your system output instead, so the audio you are trying to record gets sent to **BlackHole** and to your preferred speaker. To learn more about Multi Output Devices, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device).
