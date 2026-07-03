@@ -46,5 +46,5 @@ If **Cubase **cannot access audio input:
 
 1. Open **System Settings** (or _System Preferences_ on older macOS versions).
 2. Go to **Privacy & Security** → **Microphone**.
-3. Make sure **Cubase **is allowed to access the microphone.
-4. Restart **Cubase **if necessary.
+3. Make sure **Cubase** is allowed to access the microphone.
+4. Restart **Cubase** if necessary.
