@@ -13,13 +13,13 @@
 
 ### Application Specific Setup
 
-- [Audacity](Recording-BlackHole-with-Audacity)
-- [Ableton Live](Recording-BlackHole-with-Ableton-Live)
-- [Pro Tools](Recording-BlackHole-with-Pro-Tools)
-- [Cubase](Recording-BlackHole-with-Cubase)
-- [Logic Pro](Recording-BlackHole-with-Logic-Pro)
-- [GarageBand](Recording-BlackHole-with-GarageBand)
-- [Reaper](Recording-BlackHole-with-Reaper)
+- [Recording BlackHole with Audacity](Recording-BlackHole-with-Audacity)
+- [Recording BlackHole with Ableton Live](Recording-BlackHole-with-Ableton-Live)
+- [Recording BlackHole with Pro Tools](Recording-BlackHole-with-Pro-Tools)
+- [Recording BlackHole with Cubase](Recording-BlackHole-with-Cubase)
+- [Recording BlackHole with Logic Pro](Recording-BlackHole-with-Logic-Pro)
+- [Recording BlackHole with GarageBand](Recording-BlackHole-with-GarageBand)
+- [Recording BlackHole with Reaper](Recording-BlackHole-with-Reaper)
 - [DAW to OBS via BlackHole](How-to-Stream-Audio-from-a-DAW-into-OBS-using-BlackHole)
 
 ### Advanced Customization
