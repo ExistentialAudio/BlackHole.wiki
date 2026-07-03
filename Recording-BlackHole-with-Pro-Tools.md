@@ -42,19 +42,19 @@ _In this guide, we're recording audio from a YouTube video whose output has been
 
 ### No audio is being recorded
 
-* Make sure BlackHole 2ch is selected as the Playback Engine.
+* Make sure **BlackHole 2ch** is selected as the **Playback Engine**.
 * Verify that your audio track is record-enabled.
-* Confirm that the track's input is assigned to the correct BlackHole input (such as Input 1–2) if required by your session.
-* Ensure your source application is actively sending audio to BlackHole.
+* Confirm that the track's input is assigned to the correct **BlackHole** input (such as Input 1–2) if required by your session.
+* Ensure your source application is actively sending audio to **BlackHole**.
 
 ### BlackHole doesn't appear as a Playback Engine
 
-* Close and reopen Pro Tools after installing BlackHole.
-* If BlackHole still isn't listed, restart your Mac and launch Pro Tools again.
+* Close and reopen **Pro Tools** after installing **BlackHole**.
+* If **BlackHole** still isn't listed, restart your Mac and launch **Pro Tools** again.
 
 ### Pro Tools doesn't have microphone permission
 
-1. Open System Settings (or System Preferences on older macOS versions).
-2. Navigate to Privacy & Security → Microphone.
-3. Make sure Pro Tools is allowed to access the microphone.
-4. Restart Pro Tools if necessary.
+1. Open **System Settings** (or _System Preferences_ on older macOS versions).
+2. Navigate to **Privacy & Security** → **Microphone**.
+3. Make sure **Pro Tools** is allowed to access the microphone.
+4. Restart **Pro Tools** if necessary.
