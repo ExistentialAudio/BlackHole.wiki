@@ -7,7 +7,7 @@ The good news is that the setup is actually quite simple. Once you understand wh
 1. Open System Settings > Sound.
 2. Under Output, select BlackHole 2ch as your Output Device.
 
-![Output](https://github.com/user-attachments/assets/6c558417-858b-4644-a2b2-31aacd24892e)
+![Output](https://github.com/user-attachments/assets/cfda0d5d-39b6-4193-ae52-cb47ffa69c40)
 
 Once selected, all system audio (music, videos, games, browser audio, etc.) will be routed to BlackHole instead of your speakers or headphones.
 
