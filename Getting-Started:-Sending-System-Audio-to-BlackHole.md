@@ -1,85 +1,86 @@
-**BlackHole** works by routing your Mac's audio through a _virtual audio device_ instead of your physical speakers or headphones. If you're new to virtual audio routing, this may seem confusing at first, especially if you suddenly stop hearing sound after selecting **BlackHole**.
+Want to record or stream your Mac's system audio while still hearing everything through your speakers or headphones?
 
-The good news is that the setup is actually quite simple. Once you understand where your Mac is sending its audio, you'll be able to route system audio to your recording or streaming application in just a few steps. **This guide explains how to send your system audio to BlackHole, what to expect during the process, and how to continue hearing your audio by setting up a Multi-Output Device if needed.**
+Although audio routing can seem confusing at first, setting up a **Multi-Output Device** only takes a few minutes. Once configured, your Mac will send audio to both **BlackHole** and your listening device at the same time.
 
-## Sending your System Audio only to BlackHole
+**This is the recommended setup for most recording and streaming applications.**
 
-1. Open `System Settings` > `Sound`.
-2. Under `Output`, select `BlackHole 2ch` as your Output Device.
+## Step 1: Open Audio MIDI Setup
 
-![Output](https://github.com/user-attachments/assets/cfda0d5d-39b6-4193-ae52-cb47ffa69c40)
+* Open `Applications` > `Audio MIDI Setup`
 
-Once selected, all system audio (music, videos, games, browser audio, etc.) will be routed to **BlackHole** instead of your speakers or headphones.
+![Audio MIDI Setup](https://github.com/user-attachments/assets/5fbe0344-4590-40c9-8e8a-7125a1872803)
 
-### Common use cases:
+## Step 2: Create a **Multi-Output Device**
 
-* Recording your computer's audio in a DAW or recording software
-* Streaming desktop audio to OBS or other streaming software
-* Capturing browser audio
-* Recording online meetings
-* Sending audio into another application for processing or monitoring
+1. Click the `+` button in the lower-left corner.
+2. Select `Create Multi-Output Device`.
 
-Note: Since your Mac is now sending audio to **BlackHole**, you will no longer hear the audio through your speakers or headphones unless you create a [Multi-Output Device](https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device).
+A new **Multi-Output Device** will appear in the sidebar.
 
-## How to verify it's working
+![Multi-Output Device](https://github.com/user-attachments/assets/2b07dcc8-87fd-40b8-b70e-829e1a7f09a5)
 
-A quick way to confirm that audio is reaching **BlackHole** is to:
+## Step 3: Add Your Output Devices
 
-* Play music or a YouTube video.
-* Open the application receiving audio from **BlackHole**.
-* Select `BlackHole 2ch` as its input device.
-* Check whether the application's input meter is responding.
+With the new **Multi-Output Device** selected:
 
-If the meter is moving, **BlackHole** is successfully receiving your system audio.
+Enable the checkboxes for:
 
-## Why you can't hear anything
+1. Your headphones, speakers, USB interface, or other playback device of your selection.
+2. `BlackHole 2ch`
 
-This is expected behavior.
+Your Mac will now send audio to both devices simultaneously.
 
-**BlackHole** is a _virtual audio device_, not a physical playback device. When it is selected as your Mac's Output Device, audio is sent into the virtual driver instead of your headphones or speakers.
+![Select Devices](https://github.com/user-attachments/assets/1d4acd95-19fd-4d33-ba3d-54af8fce7410)
 
-If you need to both hear the audio and capture it, create a **Multi-Output Device** that includes:
+Enable `Drift Correction` for **BlackHole** to help maintain synchronization between devices.
 
-* BlackHole 2ch
-* Your headphones/speakers
+## Step 4: Select the **Multi-Output Device** in macOS
 
-Click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device) to learn how to create and configure a Multi-Output Device.
+1. Open `System Settings`
+2. Go to `Sound`
+3. Under `Output`, select your new Multi-Output Device.
 
-## If you're using headphones or an external audio interface
+Your Mac's system audio is now being sent to:
 
-Such as:
+* Your speakers or headphones (so you can hear it)
+* **BlackHole** (for recording or streaming)
 
-* USB headphones
-* Bluetooth headphones
-* An external audio interface (Focusrite, MOTU, Universal Audio, etc.)
+![Output](https://github.com/user-attachments/assets/e759fd8d-6fd0-4c0f-bd15-e9c8ede7c19c)
 
-You'll also need to include that device in your Multi-Output Device. Otherwise, all audio will be routed exclusively to **BlackHole**, and you won't hear anything.
+## Step 5: Select **BlackHole** Inside Your Recording Application
 
-## If an application still doesn't capture audio
+In your recording or streaming software:
 
-Some recording or streaming applications require you to manually select BlackHole 2ch as the input device.
+* Choose **BlackHole** as the audio input/source that should capture your Mac's system audio.
 
-If no audio is detected:
+Exactly how you do this depends on the application you're using. For more information, you may find a list of DAW guides [here](https://github.com/ExistentialAudio/BlackHole/wiki#application-specific-setup).
 
-* Verify your Mac's Output Device is set to **BlackHole** (or your Multi-Output Device).
-* Ensure the recording application's input is set to `BlackHole 2ch`.
-* Restart the application if it was already open before changing audio devices.
+## Troubleshooting
 
-## Need to hear audio again?
+### I can't hear any audio
 
-When you're finished recording, simply return to:
+Make sure your Multi-Output Device includes both:
 
-**System Settings** > **Sound** > **Output**
+* BlackHole
+* Your speakers or headphones
 
-and switch the Output Device back to your preferred headphones, speakers, or audio interface.
+If only BlackHole is enabled, your audio will be routed only to BlackHole and won't be audible.
+
+### My recording is silent
+
+Verify that:
+
+* macOS Output is set to the Multi-Output Device
+* Your recording software is listening to BlackHole, not your speakers or headphones
+
+### Audio is out of sync or crackling
+
+* Make sure that your speakers/headphones is set as the `Clock Source`
+* Enabling `Drift Correction` on **BlackHole**
+* Ensuring both devices use the same sample rate (typically 44.1 kHz or 48 kHz)
 
 # Need to record both your microphone and system audio?
 
-If you're trying to record:
+A **Multi-Output Device** only sends audio out of your Mac. If you also want to record your microphone together with **BlackHole**, you'll need an **Aggregate Device**.
 
-* Audio from your selected microphone
-* Your system audio routed through **BlackHole**
-
-and your recording application only allows you to select a single input device, you'll need to create an `Aggregate Device` that combines both audio sources.
-
-[Click here to learn how to create and use an Aggregate Device.](https://github.com/ExistentialAudio/BlackHole/wiki/Aggregate-Device-(In-Depth))
+[Click here to learn how to create an Aggregate Device.](https://github.com/ExistentialAudio/BlackHole/wiki/Aggregate-Device-(In-Depth))
