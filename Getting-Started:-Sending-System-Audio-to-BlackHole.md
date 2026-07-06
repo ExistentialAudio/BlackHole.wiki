@@ -34,18 +34,26 @@ Your Mac will now send audio to both devices simultaneously.
 
 Enable `Drift Correction` for **BlackHole** to help maintain synchronization between devices.
 
-## Step 4: Select the **Multi-Output Device** in macOS
+## Step 4: Select the **Multi-Output Device**
+
+
+1. Right click on Multi-Output Device recently created.
+2. Select `Use This Device For Sound Output`.
+
+![Right Click](https://github.com/user-attachments/assets/fc5d7cba-2356-44a0-8f42-4e004e7bd6b8)
+
+Alternatively, you can go to:
 
 1. Open `System Settings`
 2. Go to `Sound`
 3. Under `Output`, select your new Multi-Output Device.
 
+![Output](https://github.com/user-attachments/assets/e759fd8d-6fd0-4c0f-bd15-e9c8ede7c19c)
+
 Your Mac's system audio is now being sent to:
 
 * Your speakers or headphones (so you can hear it)
 * **BlackHole** (for recording or streaming)
-
-![Output](https://github.com/user-attachments/assets/e759fd8d-6fd0-4c0f-bd15-e9c8ede7c19c)
 
 ## Step 5: Select **BlackHole** Inside Your Recording Application
 
