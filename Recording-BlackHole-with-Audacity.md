@@ -6,6 +6,8 @@ In this guide, you'll learn how to record audio from BlackHole into Audacity. Wh
 
 This guide assumes that **BlackHole has already been configured as the destination for the audio you want to record.** If you haven't routed your system audio or application audio to BlackHole yet, complete that setup first before continuing.
 
+Also, if you want to hear the audio on your headphones/speaker while recording it, you may [click here to learn how to setup a Multi Output Device](https://github.com/ExistentialAudio/BlackHole/wiki/Getting-Started:-Creating-a-Multi-Output-Device).
+
 ## 1. Open Audio Settings
 
 Configure settings by clicking: `Audio Setup` > `Audio Settings`
