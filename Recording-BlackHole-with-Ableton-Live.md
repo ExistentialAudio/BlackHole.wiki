@@ -4,6 +4,8 @@ This guide shows you how to record audio from BlackHole into Ableton Live. Once 
 
 This guide assumes that **BlackHole has already been configured as the output for the audio you want to record.** For example, you might have your browser, media player, or another application sending audio to BlackHole.
 
+Also, if you want to hear the audio on your headphones/speaker while recording it, you may [click here to learn how to setup a Multi Output Device](https://github.com/ExistentialAudio/BlackHole/wiki/Getting-Started:-Creating-a-Multi-Output-Device).
+
 ## 1. Open Preferences
 
 Configure settings by clicking `Live` > `Settings` (or press `Command` + `,`)
