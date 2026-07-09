@@ -4,6 +4,8 @@ This guide shows you how to record audio from BlackHole in Logic Pro. Once your 
 
 This guide assumes that BlackHole has already been configured as the output device for the audio you want to record. For example, your web browser, media player, or another application should already be sending audio to BlackHole before you begin.
 
+Also, if you want to hear the audio on your headphones/speaker while recording it, you may [click here to learn how to setup a Multi Output Device](https://github.com/ExistentialAudio/BlackHole/wiki/Getting-Started:-Creating-a-Multi-Output-Device).
+
 ## 1. Create a New Track
 
 Open `Logic Pro`, choose a Track Type, and in the section that says `My instrument is connected with`, click on the `Continue` button as shown on the screenshot.
