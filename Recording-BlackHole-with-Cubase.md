@@ -4,6 +4,8 @@ This guide shows you how to record audio from BlackHole in Cubase. Once your aud
 
 This guide assumes that BlackHole has already been configured as the output device for the audio you want to record. For example, your web browser, media player, or another application should already be sending audio to BlackHole before you begin.
 
+Also, if you want to hear the audio on your headphones/speaker while recording it, you may [click here to learn how to setup a Multi Output Device](https://github.com/ExistentialAudio/BlackHole/wiki/Getting-Started:-Creating-a-Multi-Output-Device).
+
 ## 1. Select BlackHole as the Audio Driver
 
 Open Cubase and select `BlackHole 2ch` as your Audio Driver.
@@ -42,7 +44,7 @@ Press `Record` to start recording the audio sent to `BlackHole`.
 
 ### Cubase doesn't have microphone permission
 
-If **Cubase **cannot access audio input:
+If **Cubase** cannot access audio input:
 
 1. Open **System Settings** (or _System Preferences_ on older macOS versions).
 2. Go to **Privacy & Security** → **Microphone**.
