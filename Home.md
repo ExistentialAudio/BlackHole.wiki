@@ -6,7 +6,7 @@
 
 ### Audio MIDI Setup
 
-- [Multi-Output-Device](Getting-Started:-Creating-a-Multi-Output-Device)
+- [Multi Output Device](Getting-Started:-Creating-a-Multi-Output-Device)
 - [Aggregate Device In Depth](Aggregate-Device-(In-Depth))
 - [Adjust Virtual Clock](Adjust-Virtual-Clock)
 
