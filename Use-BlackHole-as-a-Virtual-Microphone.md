@@ -20,10 +20,12 @@ For example, you can select it as the output device in your DAW or set it as you
 
 Audio will now be sent to both destinations:
 
-Audio Source → Multi-Output Device
-
-→ BlackHole 2ch
-→ Speakers / Headphones
+```mermaid
+flowchart LR
+    A[Audio Source] --> B[Multi-Output Device]
+    B --> C[BlackHole 2ch]
+    B --> D[Speakers / Headphones]
+```
 
 This allows the receiving application to access the audio through BlackHole while you continue listening normally.
 
