@@ -38,3 +38,9 @@ This means that BlachHole is now running too slow or too fast compared to some o
 ### How large pitch changes are normal?
 
 The allowed range of ±1% is considerably larger than needed to match rates in nearly all cases. It's rare to require more than ±0.1%, and often the range ±0.01% is sufficent. For a 48 kHz clock this means that the actual rate tends to be no more than a few Hz off. 
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
