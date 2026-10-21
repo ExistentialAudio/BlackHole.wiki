@@ -26,3 +26,9 @@ For example, if you’re teaching an online music lesson, you can combine your m
 If you want built-in recording and convenient control over the audio you capture and share, explore Dipper.
 
 [Discover Dipper](https://dipper.audio/)
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
