@@ -15,3 +15,9 @@ In `BlackHole.c` change `kNumber_Of_Channels` to the desired number.
 ### 2. Build and Install
 
 [Build with Xcode](Build-with-Xcode)
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
