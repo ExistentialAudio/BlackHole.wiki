@@ -48,3 +48,9 @@ If **GarageBand** cannot access audio input:
 ### I can't hear the audio while recording
 
 * You may set-up a **Multi Output Device** and use it as your system output instead, so the audio you are trying to record gets sent to **BlackHole** and to your preferred speaker. To learn more about **Multi Output Devices**, you may click [here](https://github.com/ExistentialAudio/BlackHole/wiki/Multi-Output-Device).
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
