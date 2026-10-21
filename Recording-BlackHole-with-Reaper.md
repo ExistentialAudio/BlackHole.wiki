@@ -75,3 +75,9 @@ REAPER will begin recording the system audio being sent to BlackHole 2ch.
 ![Start Recording](https://github.com/user-attachments/assets/b6f5149f-6673-4851-9122-629201f57124)
 
 _**Optional**: If you added your microphone to the Aggregate Device, create another track and select Input: Mono, then choose your microphone as the input._
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
