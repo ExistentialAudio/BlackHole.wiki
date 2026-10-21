@@ -30,6 +30,8 @@ You can also uninstall by downloading and running the automated uninstaller: [Do
 
 7. Check your system preferences and/or **Audio MIDI Setup**. You should not see the BlackHole driver anymore.
 
-## Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
 
 Your suggestions help us improve our guides and plan future tutorials.
