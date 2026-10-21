@@ -56,3 +56,9 @@ If Audacity is recording but the waveform is flat:
 1. Verify that the application _(Audio Output)_ or system audio _(System Settings on your Mac > Sound)_ is actually being routed to **BlackHole**.
 2. Check that the correct **BlackHole** device (2ch, 16ch, etc.) is selected in **Audacity**.
 3. Play audio and confirm that **BlackHole** is receiving a signal before starting the recording.
+
+## Help us improve our tutorials
+
+Was anything in this guide unclear, or is there another BlackHole setup you’d like us to cover? [Share your feedback or request a tutorial](https://forms.gle/uMg4Ld6dEY3zMu778).
+
+Your suggestions help us improve our guides and plan future tutorials.
