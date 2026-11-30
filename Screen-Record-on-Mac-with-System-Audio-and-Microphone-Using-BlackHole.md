@@ -45,7 +45,7 @@ Next, we'll combine your microphone and **BlackHole** into a single input device
 Now that your audio devices are configured, you can start recording your screen.
 
 * Press `Shift + Command + 5` to open the macOS Screenshot toolbar.
-* Select R`ecord Entire Screen` or `Record Selected Portion`.
+* Select `Record Entire Screen` or `Record Selected Portion`.
 * Click `Options`.
 * Under `Microphone`, select the **Aggregate Device** you created.
 * Start the recording.
