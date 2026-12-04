@@ -10,6 +10,7 @@ Both are made by **Existential Audio**. The right choice depends on how much of 
 | **Adjust volume and panning** | Use controls in your source apps or separate mixing software. | Adjust application levels and audio-input volume and panning within Dipper. |
 | **Save an audio recording** | Send audio to a separate recording app. | Record directly to a file in Dipper. |
 | **Get hands-on control** | Configure the driver through macOS and your audio applications. | Manage your sources and mix through a visual interface. |
+| **Hear the audio through your headphones while recording** | Create a Multi-Output Device that includes BlackHole and your headphones, then select it as the output for the audio you’re recording. | Keep your headphones selected as your playback device and choose the app you want to record in Dipper. |
 
 ## Already using BlackHole? Here’s why you might want Dipper.
 
